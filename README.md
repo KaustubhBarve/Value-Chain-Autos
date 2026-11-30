@@ -1,60 +1,24 @@
-<div align="center">
+<p align="center">
+  <a href="https://kaustubhbarve.github.io/Value-Chain-Autos/"><img src=".github/readme/hero.svg" width="100%" alt="A yellow station board reading Value Chain Atlas in Marathi and English, lit by a lamp at night, with a kolam drawing itself on the ground."></a>
+</p>
 
-# Value Chain Atlas · Automotive, India
+> An animated, four-level atlas of India's automotive value chain: the full lifecycle loop, a web of 29 industries and 95 listed companies, an x-ray of a petrol car and an electric car, and working cross-sections of an engine and a traction motor.
 
-**Every vehicle is a loop. This site maps all of it, from iron ore to a single piston.**
+<p align="center">
+  <a href="https://kaustubhbarve.github.io/Value-Chain-Autos/"><img src=".github/readme/go.svg" width="100%" alt="Now boarding: open the live atlas"></a>
+</p>
 
-An animated, four-level atlas of India's automotive value chain: the full lifecycle loop, a web of 29 industries and 95 listed companies, an x-ray of a petrol car and an electric car, and working cross-sections of an engine and a traction motor.
-
-[![Live demo](https://img.shields.io/badge/live%20demo-open-0A66C2?style=for-the-badge)](https://kaustubhbarve.github.io/Value-Chain-Autos/)
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/Vanilla%20JS-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Dependencies](https://img.shields.io/badge/dependencies-0-2EA44F?style=flat-square)
-![Build step](https://img.shields.io/badge/build%20step-none-2EA44F?style=flat-square)
-![Data as of](https://img.shields.io/badge/data%20as%20of-25%20Sep%202026-6E7781?style=flat-square)
-![Hosting](https://img.shields.io/badge/hosted%20on-GitHub%20Pages-222222?style=flat-square&logo=github)
-
-[Live demo](https://kaustubhbarve.github.io/Value-Chain-Autos/) ·
-[The four levels](#the-four-levels) ·
-[Quick start](#quick-start) ·
-[Data model](#data-model) ·
-[Methodology](#methodology-and-sources) ·
-[Author](#author)
+<p align="center">
+  <img src="docs/screenshots/loop.gif" width="100%" alt="Animated Level 1: goods move clockwise and money moves anticlockwise around an 11-stop road loop, from mining to recycling">
+</p>
 
 <br>
 
-<img src="docs/screenshots/loop.gif" alt="Animated Level 1: goods move clockwise and money moves anticlockwise around an 11-stop road loop, from mining to recycling" width="100%">
+<p align="center">
+  <img src=".github/readme/route.svg" width="100%" alt="The four levels: the whole loop (11 stops), the web of industries (29 industries, 95 companies), inside a car (18 parts), inside a part (14 sub-parts).">
+</p>
 
-</div>
-
----
-
-## Table of contents
-
-- [What is a value chain](#what-is-a-value-chain)
-- [Why this project exists](#why-this-project-exists)
-- [At a glance](#at-a-glance)
-- [The four levels](#the-four-levels)
-- [Screenshots](#screenshots)
-- [Features](#features)
-- [How it works](#how-it-works)
-- [Project structure](#project-structure)
-- [Quick start](#quick-start)
-- [Data model](#data-model)
-- [Common tasks](#common-tasks)
-- [Methodology and sources](#methodology-and-sources)
-- [Known limitations](#known-limitations)
-- [Contributing](#contributing)
-- [Disclaimer](#disclaimer)
-- [License](#license)
-- [Acknowledgements](#acknowledgements)
-- [Author](#author)
-
----
-
-## What is a value chain
+### What is a value chain
 
 A **value chain** is the sequence of businesses that turn raw inputs into a finished product and then keep earning from it through its life. Each link buys from the one before it and sells to the one after it, and each captures a share of the final value.
 
@@ -67,7 +31,7 @@ In autos, that chain is unusually long and it loops back on itself:
 
 Understanding where a listed company sits in that chain explains most of what drives its numbers: whose volumes it depends on, whose prices it absorbs, and what happens to it as electric vehicles replace engines.
 
-## Why this project exists
+### Why this project exists
 
 Industry pages on stock screeners list companies in flat tables. They do not show **who sells to whom**, **which parts disappear in an electric car**, or **where the money flows after the vehicle leaves the factory**.
 
@@ -77,7 +41,7 @@ This atlas turns that into something you can see and click:
 - **For students:** a visual explanation of how the auto economy works, from ore to scrap, with real FY26 figures.
 - **For builders:** a sector-agnostic data model. Mapping another industry means writing a new `data.js`, not building a new site.
 
-## At a glance
+### At a glance
 
 | Item | Count |
 |---|---|
@@ -98,6 +62,8 @@ Selected figures shown on the site (FY26 unless stated):
 - **4.6%** of domestic OEM component supplies were EV parts, excluding lithium-ion cells (ACMA).
 - **47.48% petrol, 21.98% CNG, 18.08% diesel, 8.21% hybrid, 4.25% electric** share of new passenger vehicles by fuel.
 - **80%+** of India's rare-earth magnet imports in FY24 came from China, which has required export licences since April 2025.
+
+<br>
 
 ## The four levels
 
@@ -145,17 +111,14 @@ The site zooms in four steps. Every level links to the others, so any stop, indu
 - A **permanent-magnet synchronous motor** with 12 stator teeth, R/Y/B phase colouring (the Indian wiring convention), a rotating magnetic field, rotor magnets and a live phase-current trace.
 - A **slow-motion** toggle, and **14 sub-parts** you can pick by tapping the drawing or the chip list, each with what it is, who makes it and why it matters.
 
-## Screenshots
-
 <table>
   <tr>
     <td width="50%"><img src="docs/screenshots/hero-dark.png" alt="Level 1 in dark mode"><br><sub><b>Dark mode</b> follows the system setting.</sub></td>
-    <td width="50%"><img src="docs/screenshots/industry-web.png" alt="Industry web with a highlighted node"><br><sub><b>Supply links</b> light up on hover or focus.</sub></td>
+    <td width="50%"><img src="docs/screenshots/mobile.png" alt="Three phone screens: the loop, the web stacked vertically, and an industry drawer with company cards"><br><sub><b>Phones:</b> the header collapses into a menu, the web stacks vertically and tables become labelled cards.</sub></td>
   </tr>
 </table>
 
-<img src="docs/screenshots/mobile.png" alt="Three phone screens: the loop, the web stacked vertically, and an industry drawer with company cards" width="100%">
-<sub><b>Phones:</b> the header collapses into a menu, the industry web stacks vertically with no sideways scrolling, and company tables become labelled cards.</sub>
+<br>
 
 ## Features
 
@@ -177,7 +140,23 @@ The site zooms in four steps. Every level links to the others, so any stop, indu
 - Keyboard accessible, with visible focus and screen reader labels.
 - Animations pause when off screen or when the tab is hidden, and respect *reduced motion*.
 
-## How it works
+## Quick start
+
+No install, no build.
+
+```bash
+git clone https://github.com/KaustubhBarve/Value-Chain-Autos.git
+cd Value-Chain-Autos
+python3 -m http.server 8000
+```
+
+Open <http://localhost:8000>.
+
+Opening `index.html` directly also works. Serving over HTTP is better because the Content Security Policy then behaves as it will online. Any static server works, for example `npx serve .`.
+
+<details>
+<summary><b>How it works</b></summary>
+<br>
 
 The site is plain HTML, CSS and JavaScript. Content lives in one data file and a single script renders every level from it.
 
@@ -204,14 +183,17 @@ flowchart LR
 | Motor | Rotating field vector and three phase currents 120° apart | Stator tooth brightness follows phase current |
 | Drawer | Accessible dialog | Focus trap, Escape to close, focus returned to the opener |
 
-## Project structure
+</details>
+
+<details>
+<summary><b>Project structure</b></summary>
+<br>
 
 ```
 Value-Chain-Autos/
 ├── index.html               Page markup and inline SVG drawings; no inline scripts
 ├── 404.html                 Not-found page used by GitHub Pages
 ├── robots.txt
-├── .nojekyll                Tells GitHub Pages to serve files as they are
 ├── README.md
 ├── docs/
 │   └── screenshots/         Images used in this README
@@ -229,21 +211,11 @@ Value-Chain-Autos/
 | `assets/css/styles.css` | ~39 KB | Design tokens, layout, themes, breakpoints |
 | `index.html` | ~45 KB | Structure plus the car, engine and motor drawings |
 
-## Quick start
+</details>
 
-No install, no build.
-
-```bash
-git clone https://github.com/KaustubhBarve/Value-Chain-Autos.git
-cd Value-Chain-Autos
-python3 -m http.server 8000
-```
-
-Open <http://localhost:8000>.
-
-Opening `index.html` directly also works. Serving over HTTP is better because the Content Security Policy then behaves as it will online. Any static server works, for example `npx serve .`.
-
-## Data model
+<details>
+<summary><b>Data model</b></summary>
+<br>
 
 Everything on the page comes from `assets/js/data.js`. The constants are listed below in load order.
 
@@ -261,8 +233,7 @@ Everything on the page comes from `assets/js/data.js`. The constants are listed 
 | `VERIFIED` | Date the product lines and links were checked |
 | `PW` | The 14 engine and motor sub-parts |
 
-<details>
-<summary><b>CO_RAW: companies</b></summary>
+**CO_RAW: companies**
 
 ```js
 dhoot: ["Dhoot Transmission", "DHOOTTRANS/consolidated/", 33036.69, 73.76, 1446.42, 49.68, 24.36,
@@ -283,10 +254,8 @@ dhoot: ["Dhoot Transmission", "DHOOTTRANS/consolidated/", 33036.69, 73.76, 1446.
 | 9 | Optional `1` = show a "to verify" tag | |
 
 Use `null` for a missing figure; the page shows a dash.
-</details>
 
-<details>
-<summary><b>IND: Screener industry snapshots</b></summary>
+**IND: Screener industry snapshots**
 
 ```js
 "Passenger Cars & Utility Vehicles": [8, 1052855, 66077, 45, 9, 11, 19, -24],
@@ -302,10 +271,8 @@ Use `null` for a missing figure; the page shows a dash.
 | 5 | Operating margin, % |
 | 6 | Weighted ROCE, % |
 | 7 | Median one-year return, % |
-</details>
 
-<details>
-<summary><b>NODES: industries in the web</b></summary>
+**NODES: industries in the web**
 
 ```js
 { id: "batt", col: 1, name: "Batteries", lab: ["Batteries"], ind: [],
@@ -326,10 +293,8 @@ Use `null` for a missing figure; the page shows a dash.
 | `parts` | Car part ids from Level 3 that belong here (optional) |
 | `sub` | Label used when there is no market cap, for example "2.83 crore added in FY26" (optional) |
 | `also` | Makers that also sell heavily here, shown as chips (optional) |
-</details>
 
-<details>
-<summary><b>EDGES and LINKS: supply relationships</b></summary>
+**EDGES and LINKS: supply relationships**
 
 ```js
 // EDGES: industry level, [seller, buyer]
@@ -343,10 +308,8 @@ Use `null` for a missing figure; the page shows a dash.
 
 - Edges run **seller → buyer**. On hover, a node's incoming edges turn blue (buys from) and outgoing edges orange (sells to). Edges that run backwards in the chain, such as recycling to steel, curve around the outside.
 - In `LINKS`, supplier and customer are company ids when the company is in the web, otherwise display names. `basis` is `d` for disclosed in an IPO document or company filing, `r` for reported in the media only. The optional fifth item is the brand shown in brackets.
-</details>
 
-<details>
-<summary><b>DATA.stations: loop stops</b></summary>
+**DATA.stations: loop stops**
 
 | Field | Meaning |
 |---|---|
@@ -358,10 +321,8 @@ Use `null` for a missing figure; the page shows a dash.
 | `flow`, `inputs`, `outputs`, `drivers` | Lists shown in the drawer |
 | `anchor`, `players` | Largest player and other named players |
 | `stat`, `evx` | Key statistic `{v, l, src, url}` for petrol and electric modes |
-</details>
 
-<details>
-<summary><b>DATA.parts and PW: car parts and engine or motor parts</b></summary>
+**DATA.parts and PW: car parts and engine or motor parts**
 
 ```js
 { id: "battery", name: "Battery pack", mode: "ev", node: "batt",
@@ -377,9 +338,12 @@ Use `null` for a missing figure; the page shows a dash.
 | `co` | Company ids, `{id, note, v}`, or `[name, note, unlisted?, toVerify?]` |
 | `PW[id].kind` | "Engine part" or "Motor part" |
 | `PW[id].car` | Level 3 part opened by "Find it in the car" |
+
 </details>
 
-## Common tasks
+<details>
+<summary><b>Common tasks</b></summary>
+<br>
 
 **Refresh market data**
 
@@ -407,7 +371,11 @@ The layout, animation and drawers are sector-agnostic. Write a new `data.js` wit
 
 After any edit, run `node --check assets/js/data.js` to catch syntax errors before pushing.
 
-## Methodology and sources
+</details>
+
+<details>
+<summary><b>Methodology and sources</b></summary>
+<br>
 
 **Company data.** Market cap, P/E, ROCE and quarterly sales come from [Screener](https://www.screener.in/market/) industry pages, fetched on 25 September 2026. Screener credits its data to C-MOTS Internet Technologies.
 
@@ -423,7 +391,11 @@ Anything that could not be confirmed carries a **to verify** tag on the page.
 
 The full list of 36 sources and the verification log are in the site footer.
 
-## Known limitations
+</details>
+
+<details>
+<summary><b>Known limitations</b></summary>
+<br>
 
 - **Point-in-time data.** Market figures are a snapshot from 25 September 2026 and are not live.
 - **Top names only.** Screener's public industry pages show about the top 25 companies per industry, so smaller names are missing.
@@ -431,7 +403,11 @@ The full list of 36 sources and the verification log are in the site footer.
 - **Figures do not sum.** ACMA's OEM supplies, aftermarket and exports overlap and do not add up to total turnover.
 - **Indirect sources.** Some FY26 segment figures came from third-party summaries of company presentations and are marked for re-checking against exchange filings.
 
-## Contributing
+</details>
+
+<details>
+<summary><b>Contributing</b></summary>
+<br>
 
 Corrections are welcome, especially to company mappings and customer links.
 
@@ -440,27 +416,34 @@ Corrections are welcome, especially to company mappings and customer links.
 
 Please keep the house style: plain language, figures with their fiscal year, and a source for every number.
 
-## Disclaimer
+</details>
+
+### Disclaimer
 
 This project is for **education only**. Company names show where businesses sit in the value chain. They are **not investment recommendations** and not a complete list. Figures may be out of date or contain errors. Check them against the original filings before relying on them.
 
-## License
+### License
 
 © 2026 Kaustubh Barve. All rights reserved.
 
 No open-source license has been granted yet. You may view and fork the code on GitHub, but reuse or redistribution needs permission. Company data belongs to its respective sources.
 
-## Acknowledgements
+### Acknowledgements
 
 - [Screener](https://www.screener.in/) for public company and industry data (data by C-MOTS Internet Technologies).
 - SIAM, ACMA, FADA, IESA, EVreporter, Autocar Professional, Autocar India and the other sources listed in the site footer.
 - [Overpass](https://fonts.google.com/specimen/Overpass) and [Hind](https://fonts.google.com/specimen/Hind) typefaces via Google Fonts.
-- Badges by [Shields.io](https://shields.io/).
-
-## Author
-
-**Kaustubh Barve**
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Kaustubh%20Barve-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kaustubh-barve/)
 
 If this atlas helped you understand the auto economy, a star on the repository helps others find it.
+
+<br>
+
+<p align="center">
+  <a href="https://kaustubhbarve.com"><img src=".github/readme/next-stop.svg" width="100%" alt="Next stop: kaustubhbarve.com"></a>
+</p>
+
+<p align="center"><sub>
+  <a href="https://github.com/KaustubhBarve">More projects</a> ·
+  <a href="https://www.linkedin.com/in/kaustubh-barve/">LinkedIn</a> ·
+  The boards on this page are drawn in code, including the kolam.
+</sub></p>
